@@ -14,10 +14,6 @@ public class UserService {
 	@Autowired
 	private HanUserRepository hanuserR;
 	
-	public String hello() {
-        return "hello world!!!";
-    }
-	
 	public List<HanUser>getAllUser() {
 		List<HanUser> result=hanuserR.findAll();
 		System.out.println(result);

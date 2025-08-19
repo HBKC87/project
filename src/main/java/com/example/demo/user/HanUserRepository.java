@@ -26,4 +26,5 @@ public interface HanUserRepository extends JpaRepository<HanUser,Integer>{
 	
 	@Query("SELECT u.age AS age, COUNT(u) AS count FROM HanUser u GROUP BY u.age ORDER BY u.age")
 	List<AgeCount>countUsersAge();
+	void deleteById(int id);
 }
